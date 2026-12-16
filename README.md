@@ -1,16 +1,23 @@
-## Hi there 👋
+# ✨ Hello, I'm Kheyransa!
 
-<!--
-**Kheyransa/Kheyransa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=800020&center=true&vCenter=true&width=450&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Always+learning%2C+always+building+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Georgia\&size=22\&pause=1000\&color=800020\&center=true\&vCenter=true\&width=450\&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Always+learning%2C+always+building+%E2%9C%A8)" /> \</p>
 
-Here are some ideas to get you started:
+\<p align="center">   ✦ Baku, Azerbaijan ✦ \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✧ A little about me
+
+- 🎓 Computer Engineering student at Baku Higher Oil School
+- 🤖 Passionate about AI, Machine Learning & Deep Learning
+- 🌸 AI Engineer Program & ML Program Scholar
+- 💻 Exploring neural networks and intelligent systems
+- ✨ Turning ideas into code, one project at a time
+
+### ✧ My tech universe
+
+`Python` · `C#` · `PyTorch` · `TensorFlow` · `SQL` · `NumPy` · `Pandas`
+
+### ✧ Let's connect
+
+\<p align="center">   \<a href="[https://linkedin.com/in/kheyransagorchuyeva](https://linkedin.com/in/kheyransagorchuyeva)">     \<img src="[https://img.shields.io/badge/LinkedIn-800020?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-800020?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:xeyransaqorcuyeva\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-800020?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-800020?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   ✨ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ✨   \<br>   \<i>"Somewhere between curiosity and creativity."\</i>   \<br>   ✨ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ✨ \</p>
