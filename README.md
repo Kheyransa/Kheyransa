@@ -1,50 +1,29 @@
-# ✨ Hello, I'm Kheyransa!
+&#x20;\<h1 align="center">✦ Hello, I'm Kheyransa ✦\</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=800020&center=true&vCenter=true&width=450&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Always+learning%2C+always+building+%E2%9C%A8" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=900&color=C084FC&center=true&vCenter=true&width=480&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Curious+mind%2C+creative+ideas+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Georgia\&size=20\&duration=2500\&pause=900\&color=C084FC\&center=true\&vCenter=true\&width=480\&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Curious+mind%2C+creative+ideas+%E2%9C%A8)" /> \</p>
 
-<p align="center">
-  ✦ ⋆｡°✩ Baku, Azerbaijan ✩°｡⋆ ✦
-</p>
+\<p align="center">🎀\</p>
 
-### ✧ About me
+### ✧ A little about me
 
-- 🎓 Computer Engineering student at Baku Higher Oil School
-- 🤖 Interested in Artificial Intelligence, Machine Learning & Deep Learning
-- 🌸 AI Engineer & Machine Learning Program Scholar
-- 💻 Exploring neural networks and intelligent systems
-- ✨ Learning, experimenting and building new things
+✦ Computer Engineering @ BHOS
 
-### ✧ Tech stack
+✦ Exploring Artificial Intelligence
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-800020?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-800020?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-800020?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-800020?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-800020?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-800020?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-800020?style=flat-square&logo=git&logoColor=white" />
-</p>
+✦ Machine Learning & Deep Learning
 
-### ✧ Let's connect
+✦ Always learning something new
 
-<p align="center">
-  <a href="https://linkedin.com/in/kheyransagorchuyeva">
-    <img src="https://img.shields.io/badge/LinkedIn-800020?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:xeyransaqorcuyeva@gmail.com">
-    <img src="https://img.shields.io/badge/Email-800020?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### ✧ Things I work with
 
-<p align="center">
-  🎀
-  <br><br>
-  ✨ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ✨
-  <br>
-  <i>"Somewhere between curiosity and creativity."</i>
-  <br>
-  ✨ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ✨
-</p>
+`Python` · `PyTorch`
+
+`NumPy` · `Pandas` · `SQL`
+
+\<p align="center">
+&#x20; ✧･ﾟ: \*✧･ﾟ:\* 　　 \*:･ﾟ✧\*:･ﾟ✧
+&#x20; \<br>\<br>
+&#x20; \<i>Made of curiosity & a little bit of magic.\</i>
+&#x20; \<br>\<br>
+&#x20; ✨ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ✨
+\</p>
