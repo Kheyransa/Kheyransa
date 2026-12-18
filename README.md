@@ -1,29 +1,34 @@
-&#x20;\<h1 align="center">✦ Hello, I'm Kheyransa ✦\</h1>
+<div align="center">
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=900&color=C084FC&center=true&vCenter=true&width=480&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Curious+mind%2C+creative+ideas+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Georgia\&size=20\&duration=2500\&pause=900\&color=C084FC\&center=true\&vCenter=true\&width=480\&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Curious+mind%2C+creative+ideas+%E2%9C%A8)" /> \</p>
+![header](https://capsule-render.vercel.app/api?type=waving&color=E6DAF7&height=120&section=header)
 
-\<p align="center">🎀\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1200&color=B57EDC&center=true&vCenter=true&repeat=true&random=false&width=520&height=50&lines=Hi%2C+I%27m+Kheyransa!;Computer+Engineering+Student;Aspiring+AI+Engineer;Machine+Learning+Enthusiast;Turning+curiosity+into+innovation+%E2%9C%A8)
 
-### ✧ A little about me
+✨ ˚ ⋆ 🤍 ⋆ ˚ ✨
 
-✦ Computer Engineering @ BHOS
+</div>
 
-✦ Exploring Artificial Intelligence
+## 🎀 About Me
 
-✦ Machine Learning & Deep Learning
+✨ Computer Engineering student at **Baku Higher Oil School**  
+💜 Into **AI**, **Machine Learning** and **Deep Learning**  
 
-✦ Always learning something new
+<br>
 
-### ✧ Things I work with
+## ✨ Tech Stack
 
-`Python` · `PyTorch`
+🤍 Python  
+💜 PyTorch  
+🤍 NumPy  
+💜 Pandas  
+🌸 SQL
 
-`NumPy` · `Pandas` · `SQL`
+<div align="center">
 
-\<p align="center">
-&#x20; ✧･ﾟ: \*✧･ﾟ:\* 　　 \*:･ﾟ✧\*:･ﾟ✧
-&#x20; \<br>\<br>
-&#x20; \<i>Made of curiosity & a little bit of magic.\</i>
-&#x20; \<br>\<br>
-&#x20; ✨ ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ ✨
-\</p>
+⋆ ˚｡ ⋆ ✨ ⋆ ｡˚ ⋆
+
+*Always learning, always growing* 💫
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=E6DAF7&height=100&section=footer)
+
+</div>
